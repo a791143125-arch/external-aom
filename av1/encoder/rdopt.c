@@ -3746,7 +3746,7 @@ static AOM_INLINE void default_skip_mask(mode_skip_mask_t *mask,
         mask->ref_combo[ref1][ref2 + 1] = true;
       }
     }
-    const MV_REFERENCE_FRAME(*ref_set_combos)[2];
+    const MV_REFERENCE_FRAME(*ref_set_combos)[2] = NULL;
     int num_ref_combos;
 
     // Then enable reduced set of references explicitly.

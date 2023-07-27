@@ -446,8 +446,8 @@ static INLINE void find_best_non_dual_interp_filter(
     const int ctx0 = av1_get_pred_context_switchable_interp(xd, 0);
     const int ctx1 = av1_get_pred_context_switchable_interp(xd, 1);
     int use_actual_frame_probs = 1;
-    const int *switchable_interp_p0;
-    const int *switchable_interp_p1;
+    const int *switchable_interp_p0 = NULL;
+    const int *switchable_interp_p1 = NULL;
 #if CONFIG_FPMT_TEST
     use_actual_frame_probs =
         (cpi->ppi->fpmt_unit_test_cfg == PARALLEL_SIMULATION_ENCODE) ? 0 : 1;
